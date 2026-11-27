@@ -12,6 +12,10 @@
   <img src="https://komarev.com/ghpvc/?username=Ariifprastiyo&style=flat-square&color=blue" />
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/arif-prastiyo/"><img src="https://img.shields.io/badge/LinkedIn-Arif%20Prastiyo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
+
 ---
 
 ### 🧰 What I work on
@@ -57,14 +61,19 @@
 
 | Project | Description |
 |---|---|
-| [**Clickhouse-Cluster**](https://github.com/Ariifprastiyo/Clickhouse-Cluster) | ClickHouse cluster deployment and configuration |
-| [**redis-lab-solutions**](https://github.com/Ariifprastiyo/redis-lab-solutions) | Redis Enterprise lab scenarios and solutions |
-| [**cluster-linking**](https://github.com/Ariifprastiyo/cluster-linking) | Confluent Cluster Linking setup for multi-cluster replication |
-| [**ansible-cp**](https://github.com/Ariifprastiyo/ansible-cp) | Confluent Platform automation with Ansible |
+| [**ansible-cp**](https://github.com/Ariifprastiyo/ansible-cp) | Confluent Platform 8.x (KRaft) deployment with cp-ansible — TLS, SASL/SCRAM, RBAC/LDAP, air-gapped install |
+| [**cluster-linking**](https://github.com/Ariifprastiyo/cluster-linking) | Confluent Cluster Linking & Schema Linking for multi-cluster replication and DR |
+| [**Clickhouse-Cluster**](https://github.com/Ariifprastiyo/Clickhouse-Cluster) | Self-managed ClickHouse cluster with a 3-node ClickHouse Keeper ensemble |
+| [**Clickhouse-AllData**](https://github.com/Ariifprastiyo/Clickhouse-AllData) | ClickHouse on Kubernetes with the Altinity Operator (2 shards × 2 replicas) |
+| [**redis-lab-solutions**](https://github.com/Ariifprastiyo/redis-lab-solutions) | Redis Enterprise exercises — replication, RBAC via REST API, semantic router on RediSearch |
+| [**Critical-SOP**](https://github.com/Ariifprastiyo/Critical-SOP) | On-call incident runbooks for Kafka, Redis Enterprise, ClickHouse and OpenShift |
 
-### 📈 GitHub Stats
+### 💼 Experience
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ariifprastiyo&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ariifprastiyo&layout=compact&theme=github_dark&hide_border=true" />
-</p>
+**DevOps Engineer — PT All Data International** · Jun 2024 – Present · Jakarta<br/>
+Deploying and operating Confluent Platform, Redis Enterprise, ClickHouse and OpenShift for banking, state-owned and public-sector clients — from design and automation to go-live evidence and SOPs.
+
+### 🤝 Let's connect
+
+<a href="https://www.linkedin.com/in/arif-prastiyo/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/Ariifprastiyo"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
