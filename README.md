@@ -1,0 +1,70 @@
+<h1 align="center">Hi, I'm Arif Prastiyo 👋</h1>
+<h3 align="center">DevOps Engineer · System Administrator</h3>
+
+<p align="center">
+  Building and operating data streaming, caching and analytics platforms on Kubernetes and bare metal —
+  automated end-to-end through Git and Jenkins pipelines.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Location-Jakarta%2C%20Indonesia-0A66C2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Focus-Platform%20%26%20Data%20Infra-2EA44F?style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=Ariifprastiyo&style=flat-square&color=blue" />
+</p>
+
+---
+
+### 🧰 What I work on
+
+- ⚙️ **CI/CD** — Git-based workflows and Jenkins pipelines for build, deploy and configuration rollout
+- 📨 **Confluent / Apache Kafka** — cluster deployment with cp-ansible, Cluster Linking, CPC Gateway, TLS/SASL & LDAP, rolling upgrades
+- ⚡ **Redis Enterprise** — Active-Active (CRDB), license & cluster operations, backup/restore, Prometheus/Grafana monitoring
+- 📊 **ClickHouse** — self-managed clusters, ClickHouse Cloud migration, RBAC, dbt deployment
+- ☸️ **OpenShift & Kubernetes (Rancher)** — cluster installation, operators (CFK), Helm, Routes/Ingress, troubleshooting
+- 🐧 **Linux Administration** — RHEL/Rocky, networking, DNS, Secure Boot, storage & automation with Ansible
+
+### 🛠️ Tech Stack
+
+**CI/CD & Automation**<br/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" />
+<img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" />
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+
+**Container Platform**<br/>
+<img src="https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white" />
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+<img src="https://img.shields.io/badge/Rancher-0075A8?style=for-the-badge&logo=rancher&logoColor=white" />
+<img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+
+**Data Platform**<br/>
+<img src="https://img.shields.io/badge/Confluent-0A0A0A?style=for-the-badge&logo=confluent&logoColor=white" />
+<img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black" />
+
+**OS & Observability**<br/>
+<img src="https://img.shields.io/badge/Red%20Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white" />
+<img src="https://img.shields.io/badge/Rocky%20Linux-10B981?style=for-the-badge&logo=rockylinux&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
+<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
+
+### 📌 Featured Work
+
+| Project | Description |
+|---|---|
+| [**Clickhouse-Cluster**](https://github.com/Ariifprastiyo/Clickhouse-Cluster) | ClickHouse cluster deployment and configuration |
+| [**redis-lab-solutions**](https://github.com/Ariifprastiyo/redis-lab-solutions) | Redis Enterprise lab scenarios and solutions |
+| [**cluster-linking**](https://github.com/Ariifprastiyo/cluster-linking) | Confluent Cluster Linking setup for multi-cluster replication |
+| [**ansible-cp**](https://github.com/Ariifprastiyo/ansible-cp) | Confluent Platform automation with Ansible |
+
+### 📈 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ariifprastiyo&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ariifprastiyo&layout=compact&theme=github_dark&hide_border=true" />
+</p>
