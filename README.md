@@ -13,6 +13,7 @@
 </p>
 
 <p align="center">
+  <a href="https://ariifprastiyo.github.io"><img src="https://img.shields.io/badge/Portfolio-ariifprastiyo.github.io-4C7DFF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/arif-prastiyo/"><img src="https://img.shields.io/badge/LinkedIn-Arif%20Prastiyo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
@@ -32,6 +33,7 @@
 **CI/CD & Automation**<br/>
 <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /></a>
 <a href="https://github.com/Ariifprastiyo"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://ariifprastiyo.github.io"><img src="https://img.shields.io/badge/Portfolio-4C7DFF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://about.gitlab.com/"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" /></a>
 <a href="https://www.jenkins.io/"><img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" /></a>
 <a href="https://www.ansible.com/"><img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" /></a>
@@ -77,3 +79,4 @@ Deploying and operating Confluent Platform, Redis Enterprise, ClickHouse and Ope
 
 <a href="https://www.linkedin.com/in/arif-prastiyo/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/Ariifprastiyo"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://ariifprastiyo.github.io"><img src="https://img.shields.io/badge/Portfolio-4C7DFF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
